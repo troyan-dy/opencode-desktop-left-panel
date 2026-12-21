@@ -26,7 +26,7 @@ From the global OpenCode configuration directory (normally `~/.config/opencode`)
 git clone https://github.com/troyan-dy/opencode-desktop-left-panel.git local-themes/left-panel
 ```
 
-Add the following entries to the existing `plugins` array in your global `opencode.jsonc`:
+Add the following entry to the existing `plugins` array in your global `opencode.jsonc`:
 
 ```jsonc
 {
@@ -41,3 +41,10 @@ Add the following entries to the existing `plugins` array in your global `openco
 On Desktop windows at least 768 CSS pixels wide, the session side panel appears on the left. The outer resize handle and panel toggle move with it.
 
 This plugin uses the [experimental OpenCode Desktop GUI plugin API](https://opencode.ai/docs/build/plugins/gui).
+
+## Verification
+
+```sh
+node --check gui-experimental.cjs
+node --test
+```
